@@ -252,5 +252,3 @@ Graduate Project – Master of Science in Computer Engineering
 California State University, Northridge
 
 ---
-
-*This repository contains the implementation notebooks associated with the graduate project "Emotion Recognition Using Hybrid Deep Learning and Multimodal Fusion."*
